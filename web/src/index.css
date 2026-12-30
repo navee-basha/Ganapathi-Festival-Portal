@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.icon { font-family: 'Material Symbols Outlined'; font-weight: 400; font-feature-settings: 'liga'; -webkit-font-feature-settings: 'liga'; display: inline-block; width: 1em; height: 1em; font-size: 24px; line-height: 1 !important; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; flex-shrink: 0; letter-spacing: normal; text-transform: none; }
+:lang(kn) .font-headline, :lang(kn) .font-display, :lang(kn) .font-title { letter-spacing: 0; line-height: 1.4; }
+:lang(kn) .uppercase { letter-spacing: 0; }
+[type='checkbox'] { border-radius: 4px !important; }
+:focus-visible { outline: 2px solid #0B57D0; outline-offset: 2px; }
+.leaflet-container { font: inherit; z-index: 0; }
+.pin { display: grid; place-items: center; border-radius: 9999px; border: 2px solid #fff; box-shadow: 0 1px 4px rgb(0 0 0 / .4); color: #fff; }
+.pin .icon { font-size: 16px; }
+
+@layer components {
+  .input { @apply w-full px-3 py-2.5 rounded border border-outline bg-surface-container-lowest text-on-surface font-body text-body-md placeholder:text-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary disabled:bg-surface-container; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-full font-label text-label-lg px-gutter-lg py-2.5 text-center transition-colors duration-state-change disabled:opacity-50 disabled:cursor-not-allowed; }
+  .btn-primary { @apply bg-primary text-on-primary hover:bg-primary-container; }
+  .btn-outline { @apply border border-outline-variant bg-surface-container-lowest text-on-surface hover:bg-surface-container-low; }
+  .btn-dark { @apply bg-secondary text-on-secondary; }
+  .btn-warn { @apply bg-warning-container text-on-warning-container; }
+  .btn-danger { @apply bg-error text-on-error; }
+  .btn-sm { @apply text-label-md px-gutter-md py-2; }
+  .card { @apply bg-surface-container-lowest border border-outline-variant rounded-lg; }
+  .muted { @apply font-body text-body-md text-on-surface-variant; }
+  .small { @apply font-label text-label-sm text-on-surface-variant; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }
+@media print { .no-print { display: none !important; } }
